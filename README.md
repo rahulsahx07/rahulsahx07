@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm Manikhant07
 
-<!--
-**Manikhant07/Manikhant07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science & Engineering Student | Python Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile! 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Computer Science & Engineering student interested in Python programming, Data Science, and software development.
+
+### 🛠️ Skills & Technologies
+- Python
+- Tkinter
+- Pandas
+- Matplotlib
+- HTML
+- Git & GitHub
+
+### 🚀 My Projects
+- **Personal Expense Tracker** – A Python desktop application for managing and analyzing expenses.
+
+### 📚 Currently Learning
+- Advanced Python
+- Data Science
+- Software Development
+
+### 🎯 Goals
+To improve my programming skills and build useful real-world projects.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/Manikhant07
+
+⭐ Thanks for visiting my profile!
