@@ -26,6 +26,6 @@ I am a Computer Science & Engineering student interested in Python programming, 
 To improve my programming skills and build useful real-world projects.
 
 ### 📫 Connect With Me
-- GitHub: https://github.com/Manikhant07
+- GitHub:https://github.com/rahulsahx07
 
 ⭐ Thanks for visiting my profile!
