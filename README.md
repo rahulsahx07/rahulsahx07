@@ -1,31 +1,32 @@
-# 👋 Hi, I'm rahulsahx07
+# 👋 Hi, I'm Rahul Kumar
 
-### 💻 Computer Science & Engineering Student | Python Developer
+### 💻 Computer Science & Engineering Student | Python Developer | Data Science Enthusiast
 
 Welcome to my GitHub Profile! 🚀
 
-I am a Computer Science & Engineering student interested in Python programming, Data Science, and software development.
+I'm a Computer Science & Engineering student passionate about programming, Data Science, and software development. I enjoy learning new technologies and building practical projects.
 
 ### 🛠️ Skills & Technologies
-- Python
-- Tkinter
-- Pandas
-- Matplotlib
-- HTML
-- Git & GitHub
 
-### 🚀 My Projects
-- **Personal Expense Tracker** – A Python desktop application for managing and analyzing expenses.
+- **Programming:** Python
+- **GUI Development:** Tkinter
+- **Data Analysis:** Pandas, Matplotlib
+- **Web Technologies:** HTML
+- **Tools:** VS Code, Git & GitHub
+
+### 🚀 Featured Projects
+
+**[Personal Expense Tracker](https://github.com/rahulsahx07/Personal-Expense-Tracker)**
+
+A Python-based desktop application designed to manage, track, and analyze personal expenses with an interactive dashboard.
 
 ### 📚 Currently Learning
-- Advanced Python
-- Data Science
+
+- Advanced Python Programming
+- Data Science & Data Analysis
 - Software Development
 
-### 🎯 Goals
-To improve my programming skills and build useful real-world projects.
+### 🎯 My Goals
 
-### 📫 Connect With Me
-- GitHub:https://github.com/rahulsahx07
-
-⭐ Thanks for visiting my profile!
+- Improve my programming and problem-solving skills.
+- Build
